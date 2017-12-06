@@ -8,7 +8,7 @@ _Returns the max players of your server!_
 
 **Syntax(es)**
 
-`[eazysk] [server('s)] max players`
+`[eazysk] [server[s]] max players`
 
 `[eazysk] max player[s] of server`
 
@@ -34,3 +34,20 @@ _Returns your server version!_
 `message "%server's version%"`
 
 `message "The server version is: %version of server%"`
+
+### **Skript Version**. 
+
+_Returns your skript version!_
+
+**Syntax(es)**
+
+`[eazysk] skript[s] version`
+
+
+`[eazysk] version of skript`
+
+**Example(s)**
+
+`message "%skript version%"`
+
+`message "The skript version is: %version of skript%"`
