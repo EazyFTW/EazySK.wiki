@@ -22,13 +22,13 @@ _Checks if the max player's of your server is a certain integer!_
 
         message "False, There are %max players% max people allowed on this server!"
 
-### **Server Version Contains**. 
+### **Server Version**. 
 
 _Checks if your server version contains or doesn't contain a certain string!_
 
 **Syntax(es)**
 
-`[eazysk] [if] server version (does not|doesn't) contain %string%`
+`[eazysk] [if] server version is %string%`
 
 `[eazysk] [if] server version contains %string%`
 
@@ -41,3 +41,23 @@ _Checks if your server version contains or doesn't contain a certain string!_
     else:
 
         message "False, Your server is not running 1.12, it is running %server version%"
+
+### **Skript Version**. 
+
+_Checks if your server version contains or doesn't contain a certain string!_
+
+**Syntax(es)**
+
+`[eazysk] [if] skript version is %string%`
+
+`[eazysk] [if] skript version contains %string%`
+
+**Example(s)**
+
+    if skript version is "2.2-dev32c":
+
+        message "True, Your skript version is dev32c"
+
+    else:
+
+        message "False, Your skript version is not dev32c, it is running %skript version%"
